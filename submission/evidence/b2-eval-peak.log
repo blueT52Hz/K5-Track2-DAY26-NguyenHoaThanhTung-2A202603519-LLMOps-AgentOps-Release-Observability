@@ -1,0 +1,3 @@
+v2.yaml [sha256:7e41ec15c2eb6615] dataset ds-4721a0d109
+  n=20 (chấm 20, coverage 100.0%) | score 93.3% [cat 90.0%, pri 90.0%, esc 100.0%] | json_valid 100.0% | tool_err 0.0% | p95 1147 ms | cost/item $0.000088
+  report: submission\reports\eval-v2-peak.json
